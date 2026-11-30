@@ -53,7 +53,9 @@ with open('models/fitted_model.pickle2', 'rb') as modelFile:
     prediction_model = pickle.load(modelFile)
 
 user_symptoms = set()
-
+# Meddy Medical Chatbot
+# Flow: user message -> NLTK tokenize + stem -> PyTorch NN finds the symptom
+# -> on "done", scikit-learn model predicts the disease -> show description + precautions
 app = Flask(__name__)
 
 
