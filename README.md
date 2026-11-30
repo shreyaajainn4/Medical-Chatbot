@@ -232,7 +232,6 @@ http://127.0.0.1:5000
 
 ---
 
-## 📁 Project Structure
 
 ## 📁 Project Structure
 
@@ -284,9 +283,6 @@ Meddy/
 └── run.sh
 
 ```
-
-
-*Note: Update this structure to reflect the actual files and folders in your repository.*
 
 ---
 
