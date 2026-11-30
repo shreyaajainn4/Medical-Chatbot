@@ -234,31 +234,57 @@ http://127.0.0.1:5000
 
 ## 📁 Project Structure
 
+## 📁 Project Structure
+
 ```text
 Meddy/
 │
-├── app.py
-├── requirements.txt
+├── css/
+│   └── style.css
 │
-├── assets/
-│   ├── background.svg
-│   ├── meddy-home.png
-│   ├── meddy-chat.png
-│   └── meddy-result.png
+├── js/
+│   └── main.js
 │
 ├── templates/
 │   └── index.html
 │
+├── data/
+│   ├── Symptom-severity.csv
+│   ├── dataset.csv
+│   ├── list_of_symptoms.pickle
+│   ├── symptom_Description.csv
+│   └── symptom_precaution.csv
+│
+├── models/
+│   ├── data.pth
+│   ├── fitted_model.pickle
+│   └── fitted_model.pickle2
+│
 ├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
+│   └── assets/
+│       ├── files/
+│       │   └── ds_symptoms.txt
+│       │
+│       └── img/
+│           └── background.svg
 │
-├── model/
-│   └── ...
-│
-└── README.md
+├── .gitignore
+├── LICENSE
+├── Meddy.ipynb
+├── README.md
+├── README_DEPLOY.md
+├── REPORT.md
+├── app.py
+├── intents.json
+├── intents_short.json
+├── nltk_utils.py
+├── nnet.py
+├── requirements.txt
+└── run.bat
+└── run.sh
+
 ```
+
 
 *Note: Update this structure to reflect the actual files and folders in your repository.*
 
